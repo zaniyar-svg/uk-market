@@ -1,0 +1,2 @@
+UK Market From Chra
+Unzip and open index.html. For hosting, upload the extracted files at the web root. The city-specific offers in local.js were checked on 2026-11-19. Store inventory and final prices are confirmed by UK Market on WhatsApp.
