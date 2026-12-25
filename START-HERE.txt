@@ -1,2 +1,7 @@
-UK Market From Chra
-Unzip and open index.html. For hosting, upload the extracted files at the web root. The city-specific offers in local.js were checked on 2026-11-19. Store inventory and final prices are confirmed by UK Market on WhatsApp.
+UK MARKET — Responsive Website
+1) Extract this ZIP.
+2) Upload the contents of the UK-MARKET-WEBSITE folder to your hosting web root (for example Vercel, Netlify, or your own hosting).
+3) Open index.html through a local web server or hosted URL. Service worker/PWA install requires HTTPS.
+The original 232 product records and media assets are preserved.
+Current checkout prepares a WhatsApp order; no real payment gateway, live USD rate, stock sync, or server-side order database is connected.
+Phone: 0750 640 5440

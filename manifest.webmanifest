@@ -1,0 +1,15 @@
+{
+  "name": "UK MARKET From Chra",
+  "short_name": "UK MARKET",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#03130e",
+  "theme_color": "#03130e",
+  "icons": [
+    {
+      "src": "img/uk-market-chra-mark.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
