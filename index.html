@@ -46,15 +46,17 @@
 </section>
 
 <section class="categories section-wrap" id="categories">
-  <button class="category active" data-category=""><span>🍿</span>Snacks</button>
-  <button class="category" data-category="drinks"><span>🥤</span>Drinks</button>
+  <button class="category active" data-category=""><span>▦</span>All Products</button>
+  <button class="category" data-category="snacks"><span>🍿</span>Snacks</button>
   <button class="category" data-category="biscuits"><span>🍪</span>Biscuits</button>
-  <button class="category" data-category="sweets"><span>🍫</span>Chocolates</button>
   <button class="category" data-category="cakes"><span>🍰</span>Cakes</button>
-  <button class="category" data-category="dairy"><span>🥛</span>Dairy</button>
-  <button class="category" data-category="household"><span>🧴</span>Household</button>
-  <button class="category" data-category="personal"><span>🧼</span>Personal Care</button>
-  <button class="category" data-category="more"><span>▦</span>More</button>
+  <button class="category" data-category="sweets"><span>🍫</span>Chocolates</button>
+  <button class="category" data-category="drinks,soda,energy,water,juice"><span>🥤</span>Drinks</button>
+  <button class="category" data-category="wafers"><span>🧇</span>Wafers</button>
+  <button class="category" data-category="tea"><span>🍵</span>Tea</button>
+  <button class="category" data-category="fruit"><span>🍎</span>Fruit</button>
+  <button class="category" data-category="fresh"><span>🥬</span>Fresh</button>
+  <button class="category" data-category="pantry"><span>🛒</span>Pantry</button>
 </section>
 
 <section class="shop-layout section-wrap">
@@ -108,11 +110,18 @@
 <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
   <div class="drawer-head"><h2>Your Cart</h2><button id="closeCart">✕</button></div>
   <div id="cartItems" class="cart-items"></div>
-  <div class="drawer-bottom"><div class="free-progress"><b id="freeMessage">Add items to unlock free delivery</b><div><i id="freeBar"></i></div></div><div class="drawer-total">Total <strong id="drawerTotal">0 IQD</strong></div><button class="checkout" id="checkoutBtn">Checkout with WhatsApp →</button><small>Guest checkout · No account required</small></div>
+  <div class="drawer-bottom"><div class="free-progress"><b id="freeMessage">Add items to unlock free delivery</b><div><i id="freeBar"></i></div></div><div class="drawer-total">Total <strong id="drawerTotal">0 IQD</strong></div>
+  <div class="checkout-fields">
+    <label for="orderName">Name</label><input id="orderName" type="text" autocomplete="name" placeholder="Your name">
+    <label for="orderPhone">Phone</label><input id="orderPhone" type="tel" autocomplete="tel" placeholder="Phone number">
+    <label for="orderAddress">Address</label><textarea id="orderAddress" rows="2" autocomplete="street-address" placeholder="Delivery address"></textarea>
+  </div>
+  <button class="checkout" id="checkoutBtn">Checkout with WhatsApp →</button><small>Guest checkout · No account required</small></div>
 </aside>
 <div class="toast" id="toast" role="status"></div>
 
 <script src="local.js"></script>
+<script src="i18n.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
